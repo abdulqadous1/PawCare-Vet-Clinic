@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Pet accessories | PawCare Vet Clinic</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+</head>
+<body>
+    <header>
+        <h1>PawCare Vet Clinic</h1>
+        <p>Care for every paw.</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="accessories.html" class="active">Accessories</a>
+        <a href="food.html">Pet Food</a>
+        <a href="breeding.html">Breeding</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+    <section>
+        <h2>Pet accessories</h2>
+        <div class="cards">
+        <article class="card">
+            <img src="images/collar.png" alt="Adjustable collar illustration">
+            <h3>Adjustable collar</h3>
+            <p>For everyday identification and walks.</p>
+            <p class="price">PKR 650</p>
+            <a class="button" href="#request">Choose in order form</a>
+        </article>
+        <article class="card">
+            <img src="images/bowl.png" alt="Feeding bowl illustration">
+            <h3>Feeding bowl</h3>
+            <p>Easy-to-clean bowl for meals or water.</p>
+            <p class="price">PKR 850</p>
+            <a class="button" href="#request">Choose in order form</a>
+        </article>
+        <article class="card">
+            <img src="images/toy.png" alt="Play ball illustration">
+            <h3>Play ball</h3>
+            <p>A sample play accessory; choose a size suitable for your pet.</p>
+            <p class="price">PKR 450</p>
+            <a class="button" href="#request">Choose in order form</a>
+        </article>
+        </div>
+    </section>
+    <section class="panel" id="request">
+        <h2>Order</h2>
+        <form action="demo.html" method="get">
+    <label for="product">Select product</label>
+    <select class="field" id="product" name="product" required>
+        <option value="">Choose an option</option>
+        <option value="Adjustable collar">Adjustable collar</option>
+        <option value="Feeding bowl">Feeding bowl</option>
+        <option value="Play ball">Play ball</option>
+    </select>
+    <label for="quantity">Quantity</label>
+    <input class="field" type="number" id="quantity" name="quantity" min="1" max="10" value="1" required>
+    <label for="customer">Customer name</label>
+    <input class="field" type="text" id="customer" name="customer" required>
+    <input type="submit" value="Preview order">
+    <input type="reset" value="Clear">
+</form>
+    </section>
+    </main>
+    <footer>
+        <p>PawCare Vet Clinic | ICT final Project</p>
+        
+    </footer>
+</body>
+</html>

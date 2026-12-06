@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Pet food | PawCare Vet Clinic</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>PawCare Vet Clinic</h1>
+        <p>Care for every paw.</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="accessories.html">Accessories</a>
+        <a href="food.html" class="active">Pet Food</a>
+        <a href="breeding.html">Breeding</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+    <section>
+        <h2>Pet food</h2>
+        <div class="cards">
+        <article class="card">
+            <img src="images/cat-food.png" alt="Adult cat food illustration">
+            <h3>Adult cat food</h3>
+            <p>Sample 1 kg dry food pack.</p>
+            <p class="price">PKR 1800</p>
+            <a class="button" href="#request">Choose in order form</a>
+        </article>
+        <article class="card">
+            <img src="images/dog-food.png" alt="Adult dog food illustration">
+            <h3>Adult dog food</h3>
+            <p>Sample 1 kg dry food pack.</p>
+            <p class="price">PKR 1600</p>
+            <a class="button" href="#request">Choose in order form</a>
+        </article>
+        <article class="card">
+            <img src="images/treats.png" alt="Pet treats illustration">
+            <h3>Pet treats</h3>
+            <p>Sample 100 g pack. Check suitability for your pet.</p>
+            <p class="price">PKR 500</p>
+            <a class="button" href="#request">Choose in order form</a>
+        </article>
+        </div>
+    </section>
+    <section class="panel" id="request">
+        <h2>Order here</h2>
+       <form action="demo.html" method="get">
+    <label for="product">Select product</label>
+    <select class="field" id="product" name="product" required>
+        <option value="">Choose an option</option>
+        <option value="Adult cat food">Adult cat food</option>
+        <option value="Adult dog food">Adult dog food</option>
+        <option value="Pet treats">Pet treats</option>
+    </select>
+    <label for="quantity">Quantity</label>
+    <input class="field" type="number" id="quantity" name="quantity" min="1" max="10" value="1" required>
+    <label for="customer">Customer name</label>
+    <input class="field" type="text" id="customer" name="customer" required>
+    <input type="submit" value="Preview order">
+    <input type="reset" value="Clear">
+</form>
+    </section>
+    </main>
+    <footer>
+       <p>PawCare Vet Clinic | ICT final Project</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Appointments | PawCare Vet Clinic</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>PawCare Vet Clinic</h1>
+        <p>Care for every paw.</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="appointments.html" class="active">Appointments</a>
+        <a href="accessories.html">Accessories</a>
+        <a href="food.html">Pet Food</a>
+        <a href="breeding.html">Breeding</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+    <section>
+        <h2>Book a veterinary appointment</h2>
+        <p>Choose one of our three listed doctors</p>
+        <div class="cards">
+        <article class="card">
+            <img src="images/vet.png" alt="Medical clipboard icon">
+            <h3>Dr Abdul Qadous</h3>
+            <p>26F-0606</p>
+            <p>Veterinary consultant</p>
+            <a class="button" href="#request">Choose in form</a>
+        </article>
+        <article class="card">
+            <img src="images/vet.png" alt="Medical clipboard icon">
+            <h3>Dr Noor Fatima</h3>
+            <p>26F-0612</p>
+            <p>Veterinary consultant</p>
+            <a class="button" href="#request">Choose in form</a>
+        </article>
+        <article class="card">
+            <img src="images/vet.png" alt="Medical clipboard icon">
+            <h3>Dr Aqsa Khan</h3>
+            <p>26F-0604</p>
+            <p>Veterinary consultant</p>
+            <a class="button" href="#request">Choose in form</a>
+        </article>
+        </div>
+    </section>
+    <section class="panel" id="request">
+        <h2>Appointment request</h2>
+        <form action="demo.html" method="get">
+    <label for="owner">Owner name (sample)</label>
+    <input class="field" type="text" id="owner" name="owner" required>
+    <label for="pet">Pet name</label>
+    <input class="field" type="text" id="pet" name="pet" required>
+    <label for="doctor">Select doctor</label>
+    <select class="field" id="doctor" name="doctor" required>
+        <option value="">Choose an option</option>
+        <option value="Dr Abdul Qadous">Dr Abdul Qadous</option>
+        <option value="Dr Noor Fatima">Dr Noor Fatima</option>
+        <option value="Dr Aqsa Khan">Dr Aqsa Khan</option>
+    </select>
+    <label for="service">Reason for visit</label>
+    <select class="field" id="service" name="service" required>
+        <option value="">Choose an option</option>
+        <option value="General checkup">General checkup</option>
+        <option value="Vaccination consultation">Vaccination consultation</option>
+        <option value="Health concern">Health concern</option>
+        <option value="Follow-up">Follow-up</option>
+    </select>
+    <label for="date">Preferred date</label>
+    <input class="field" type="date" id="date" name="date" required>
+    <label for="time">Preferred time</label>
+    <select class="field" id="time" name="time" required>
+        <option value="">Choose an option</option>
+        <option value="10:00 AM">10:00 AM</option>
+        <option value="12:00 PM">12:00 PM</option>
+        <option value="3:00 PM">3:00 PM</option>
+        <option value="5:00 PM">5:00 PM</option>
+    </select>
+    <label for="notes">Reason or notes</label>
+    <textarea class="field" id="notes" name="notes" rows="4" required></textarea>
+    <input type="submit" value="Preview appointment">
+    <input type="reset" value="Clear">
+</form>
+    </section>
+    </main>
+    <footer>
+        <p>PawCare Vet Clinic | ICT final Project</p>
+    </footer>
+</body>
+</html>

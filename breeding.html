@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Breeding | PawCare Vet Clinic</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>PawCare Vet Clinic</h1>
+        <p>Care for every paw.</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="accessories.html">Accessories</a>
+        <a href="food.html">Pet Food</a>
+        <a href="breeding.html" class="active">Breeding</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+    <section id="hero">
+        <div class="hero-text">
+            <h2>Responsible breeding consultations</h2>
+            <p>Start with veterinary advice, a health assessment and a discussion of animal welfare. A request does not guarantee suitability or a breeding arrangement.</p>
+            <a class="button" href="#request">Request a consultation</a>
+        </div>
+        <div class="hero-picture">
+            <img src="images/breeding.png" alt="Illustration of two cats">
+        </div>
+    </section>
+    <section class="panel">
+        <h2>Before breeding</h2>
+        <ul>
+            <li>Discuss the pet's age, health and medical history with a veterinarian.</li>
+            <li>Ask about suitable health and genetic screening.</li>
+            <li>Plan for animal welfare and responsible care of offspring.</li>
+        </ul>
+    </section>
+    <section class="panel" id="request">
+        <h2>Breeding consultation request</h2>
+       <form action="demo.html" method="get">
+    <label for="owner">Owner name</label>
+    <input class="field" type="text" id="owner" name="owner" required>
+    <label for="pet">Pet name</label>
+    <input class="field" type="text" id="pet" name="pet" required>
+    <label for="species">Pet species</label>
+    <select class="field" id="species" name="species" required>
+        <option value="">Choose an option</option>
+        <option value="Cat">Cat</option>
+        <option value="Dog">Dog</option>
+        <option value="Other">Other</option>
+    </select>
+    <label for="breed">Breed</label>
+    <input class="field" type="text" id="breed" name="breed" required>
+    <label for="age">Pet age in years</label>
+    <input class="field" type="number" id="age" name="age" min="0" step="0.5" required>
+    <label for="sex">Pet sex</label>
+    <select class="field" id="sex" name="sex" required>
+        <option value="">Choose an option</option>
+        <option value="Female">Female</option>
+        <option value="Male">Male</option>
+    </select>
+    <label for="date">Preferred date</label>
+    <input class="field" type="date" id="date" name="date" required>
+    <label for="notes">Health history or questions</label>
+    <textarea class="field" id="notes" name="notes" rows="4" required></textarea>
+    <input type="submit" value="Preview consultation">
+    <input type="reset" value="Clear">
+</form>
+    </section>
+    </main>
+    <footer>
+        <p>PawCare Vet Clinic | ICT final Project</p>
+    </footer>
+</body>
+</html>
